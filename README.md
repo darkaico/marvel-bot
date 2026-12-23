@@ -1,3 +1,10 @@
+> [!NOTE]
+> **Archived project**
+>
+> I built this project before AI-assisted coding became part of my workflow. I'm keeping it public as a snapshot of how I approached software development at the time, from architecture and testing to CI/CD and deployment.
+>
+> This repository is no longer maintained. Its dependencies may be outdated, and it is not intended for production use.
+
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=darkaico_marvel-bot&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=darkaico_marvel-bot)
 
 # Marvel Bot
