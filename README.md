@@ -5,8 +5,6 @@
 >
 > This repository is no longer maintained. Its dependencies may be outdated, and it is not intended for production use.
 
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=darkaico_marvel-bot&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=darkaico_marvel-bot)
-
 # Marvel Bot
 
 Simple bot that fetch data from [Marvel API](https://developer.marvel.com/docs#!/public)
